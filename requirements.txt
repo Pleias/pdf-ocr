@@ -482,7 +482,7 @@ sentencepiece==0.2.3
     #   xgrammar
 sentry-sdk==2.75.0
     # via fastapi-cloud-cli
-setuptools==79.0.1
+setuptools==84.1.0
     # via
     #   torch
     #   triton
