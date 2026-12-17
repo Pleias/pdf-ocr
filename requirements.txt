@@ -611,7 +611,7 @@ xformers==0.0.30
     # via
     #   pdf-ocr
     #   vllm
-xgrammar==0.1.19 ; platform_machine == 'aarch64' or platform_machine == 'x86_64'
+xgrammar==0.1.32 ; platform_machine == 'aarch64' or platform_machine == 'x86_64'
     # via vllm
 yarl==1.25.1
     # via aiohttp
